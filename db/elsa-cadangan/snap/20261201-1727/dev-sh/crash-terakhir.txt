@@ -1,0 +1,40 @@
+ GET /api/elsa 200 in 17ms (compile: 1804µs, render: 15ms)
+[bybit-anti-mati] ELSAUSDT D gagal (bybit 403 ELSAUSDT D) — pakai cache usang 24 mnt
+ GET /api/elsa 200 in 16ms (compile: 1785µs, render: 14ms)
+[bybit-anti-mati] ELSAUSDT D gagal (bybit 403 ELSAUSDT D) — pakai cache usang 24 mnt
+ GET /api/elsa/ujian-mandiri 200 in 23ms (compile: 1662µs, render: 21ms)
+ POST /api/elsa 200 in 349ms (compile: 1556µs, render: 348ms)
+[bybit-anti-mati] ELSAUSDT D gagal (bybit 403 ELSAUSDT D) — pakai cache usang 24 mnt
+[bybit-anti-mati] ELSAUSDT D gagal (bybit 403 ELSAUSDT D) — pakai cache usang 24 mnt
+⨯ ./src/lib/elsa/radar-roso.ts:633:9
+Ecmascript file had an error
+[0m [90m 631 |[39m   }[33m;[39m
+ [90m 632 |[39m
+[31m[1m>[22m[39m[90m 633 |[39m   [36mconst[39m absorpsi [33m=[39m {
+ [90m     |[39m         [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 634 |[39m     nKandel[33m:[39m nAbsorb[33m,[39m hariDiukur[33m,[39m contoh[33m:[39m contohAbsorb[33m,[39m
+ [90m 635 |[39m     teks[33m:[39m [32m`${nAbsorb} kandel absorpsi dalam ${hariDiukur} hari — gudang/exchange menampung diam-diam; mereka menyimpan karena sadar lebih dahulu.`[39m[33m,[39m
+ [90m 636 |[39m   }[33m;[39m[0m
+
+the name `absorpsi` is defined multiple times
+
+Import trace:
+  App Route:
+    ./src/lib/elsa/radar-roso.ts
+    ./src/app/api/elsa/radar-roso/route.ts
+
+
+ GET /api/elsa/radar-roso 500 in 2.4s (compile: 2.4s, render: 7ms)
+ GET /api/elsa 500 in 314ms (compile: 309ms, render: 5ms)
+ GET /api/elsa 500 in 2.0s (compile: 1928ms, render: 95ms)
+ GET /api/elsa 500 in 18ms (compile: 12ms, render: 6ms)
+ GET /api/elsa 500 in 29ms (compile: 22ms, render: 7ms)
+ GET /api/elsa 500 in 18ms (compile: 12ms, render: 6ms)
+ GET /api/elsa 500 in 19ms (compile: 14ms, render: 5ms)
+ GET /api/elsa 500 in 18ms (compile: 12ms, render: 6ms)
+ GET /api/elsa 500 in 18ms (compile: 13ms, render: 6ms)
+ GET /api/elsa 500 in 22ms (compile: 13ms, render: 9ms)
+ GET /api/elsa 500 in 19ms (compile: 13ms, render: 5ms)
+ GET /api/elsa 500 in 175ms (compile: 170ms, render: 5ms)
+ GET /api/elsa 500 in 181ms (compile: 175ms, render: 6ms)
+ GET /api/elsa 500 in 16ms (compile: 11ms, render: 4ms)

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-02T03:03:23Z",
+ "fase": "NETRAL",
+ "skorFase": 0.3,
+ "masihNaikSkor": 23.9,
+ "jawabanKode": "LEMAH",
+ "jawaban": "BUKTI NAIK LEMAH — bukan karena tinggi; rantai yang mati: momentum-hidup, puncak-segar, tarikan-dalam, tape-searah, denyut-teratur",
+ "harga": 0.10505,
+ "puncak24j": 0.11791,
+ "umurPuncakMenit": 1204.8,
+ "drawdownPct": 10.91,
+ "kecocokanKasus": [
+  {
+   "kasus": "MELONJAK 14.5% (2026-12-01 10:39 UTC)",
+   "skor": 0.25,
+   "ruangHistorisSetelahIgnisiPct": -14.5
+  },
+  {
+   "kasus": "MELONJAK 12.3% (2026-12-01 09:49 UTC)",
+   "skor": 0.25,
+   "ruangHistorisSetelahIgnisiPct": -12.6
+  }
+ ],
+ "bukti": [
+  "momen5m +0.00%, 0/15 menit positif",
+  "puncak 24j 1205 mnt lalu, harga 10.9% di bawahnya",
+  "tarik-balik 10.9% dari puncak",
+  "imbang beli +0%",
+  "perubahan 24j +0.00%",
+  "funding 0.000% — dingin",
+  "ritme menit naik 0/15",
+  "fase terdeteksi NETRAL (skor bentuk 0.30)"
+ ],
+ "adiliTerakhir": {
+  "at": "2026-12-02T03:03:23Z",
+  "jenis": "adili",
+  "prediksiAt": "2026-12-02T02:02:32Z",
+  "prediksi": "LEMAH",
+  "harga0": 0.10691,
+  "harga60m": 0.10505,
+  "chgPct": -1.74,
+  "verdict": "TEPAT"
+ }
+}

@@ -1,0 +1,367 @@
+{
+"at": "2026-11-29T07:39:01Z",
+"sidik": {
+"ledger_len": 3,
+"ingatan_len": 2,
+"events_len": 24,
+"bukuCuan_len": 7
+},
+"manifest": {
+"db/elsa/toko.json": [
+813612,
+"b194149ce5a5"
+],
+"db/elsa/riwayat_btc.json": [
+214835,
+"8298da2ff688"
+],
+"db/elsa/dompet.json": [
+130381,
+"7f9538e692db"
+],
+"db/elsa/riwayat_jam.json": [
+592266,
+"300c9fd79303"
+],
+"db/elsa/riwayat_harian.json": [
+31441,
+"b6f172846a80"
+],
+"db/elsa/sumber_denyut.json": [
+6447,
+"8c8339fa0e02"
+],
+"db/elsa/sumber_kotor.json": [
+2956,
+"8b93cafbbcfd"
+],
+"db/elsa/pertumbuhan/neuron.json": [
+3197,
+"9fd0820abdc2"
+],
+"db/elsa/pertumbuhan/riwayat.json": [
+698386,
+"2c7fe3ef4aa1"
+],
+"db/elsa/pertumbuhan/agi.json": [
+8524,
+"a92c4406d2c4"
+],
+"db/elsa/paus/predator.json": [
+29707,
+"dea63ea7a776"
+],
+"db/elsa/paus/neuron.json": [
+169784,
+"6d74eb721ac0"
+],
+"db/elsa/paus/ignisi.json": [
+16854,
+"46982dbd32cf"
+],
+"db/elsa/paus/tape.json": [
+288435,
+"81b667083bb5"
+],
+"db/elsa/paus/dinding-senyap.json": [
+8394,
+"6b7b9353afbd"
+],
+"db/elsa/paus/mawas.json": [
+2708,
+"ab3f61a48336"
+],
+"db/elsa/dompet-jantung/keputusan.json": [
+3143,
+"3c529e9db14e"
+],
+"db/elsa/dompet-jantung/neuron.json": [
+395,
+"48a90cfa6b2e"
+],
+"db/elsa/dompet-jantung/denyut.json": [
+594,
+"c6dfd0df440e"
+],
+"db/elsa/dompet-jantung/jurnal.json": [
+188561,
+"57cd7fe27919"
+],
+"db/elsa/lintasan/neuron.json": [
+32224,
+"8f270fc17a77"
+],
+"db/elsa/arena/perang.json": [
+2825,
+"5bc5b7564c1c"
+],
+"db/elsa/penjaga/boot.jsonl": [
+57437,
+"ad0f85bf1225"
+],
+"db/elsa/mandat/diproses.jsonl": [
+1268,
+"20aff285f943"
+],
+"db/elsa/mandat/denyut.json": [
+179,
+"e20cdc283422"
+],
+"db/elsa/mandat/surat/PETA arah.txt": [
+565,
+"cad2184bd299"
+],
+"db/elsa/mandat/surat/uji-kotak-surat.md": [
+501,
+"e42905eb3a8f"
+],
+"db/elsa/mandat/surat/MANDAT-TUJUH-otak-gudang-2026-11-28.txt": [
+1802,
+"583e94017bd9"
+],
+"db/elsa/watchdog/log.jsonl": [
+251292,
+"5eca4a2ccff9"
+],
+"db/elsa/github/terakhir.json": [
+231,
+"19ce35ed05ea"
+],
+"db/elsa/persilangan/bus.json": [
+187389,
+"04c9b94d3f00"
+],
+"db/elsa/mandiri/pelindung-db.json": [
+151,
+"9a484e8b6981"
+],
+"db/elsa/mandiri/anti-mati.jsonl": [
+4597,
+"b24e507b4479"
+],
+"db/elsa/mandiri/pantau-permenit.jsonl": [
+600911,
+"372331294cea"
+],
+"db/elsa/mandiri/genome-cron.json": [
+4599,
+"a840e5b049a0"
+],
+"db/elsa/mandiri/nadi-prev.jsonl": [
+24962,
+"0b64887833bd"
+],
+"db/elsa/mandiri/nadi-prev.json": [
+191,
+"40bbc3644be6"
+],
+"db/elsa/mandiri/jangkar-nafas.json": [
+68,
+"b0d4d4fa65b0"
+],
+"db/elsa/mandiri/runtime.jsonl": [
+467524,
+"49a05cde6fb8"
+],
+"db/elsa/mandiri/penyelam-gagal.jsonl": [
+6446,
+"d6d28cbc6f6a"
+],
+"db/elsa/mandiri/anti-mati-status.json": [
+101,
+"e12f75ce2660"
+],
+"db/elsa/mandiri/pantau-permenit-status.json": [
+405,
+"cdaca47f470d"
+],
+"db/elsa/mandiri/uji-kematian.jsonl": [
+3809,
+"7e9332fe0f97"
+],
+"db/elsa/mandiri/denyut.json": [
+658,
+"8c8073619ed2"
+],
+"db/elsa/mandiri/kejar-cuan.json": [
+2595,
+"7272c22ee8cb"
+],
+"db/elsa/mandiri/riwayat.jsonl": [
+93158,
+"ec42385f1422"
+],
+"db/elsa/mandiri/permenit-kematian.jsonl": [
+2081,
+"8e682b239e7e"
+],
+"db/elsa/mandiri/formulasi-pasar.json": [
+1531,
+"33123e48e594"
+],
+"db/elsa/mandiri/skill-naik.jsonl": [
+1725,
+"1689bc99b296"
+],
+"db/elsa/mandiri/formulasi-pasar.md": [
+36697,
+"36204366eeb2"
+],
+"db/elsa/mandiri/reset-skillall.jsonl": [
+1108,
+"a581d171c397"
+],
+"db/elsa/mandiri/mandiri-agentic.jsonl": [
+261,
+"53686ebee5be"
+],
+"db/elsa/mandiri/mandiri-agentic.json": [
+1229,
+"f0f92371ae88"
+],
+"db/elsa/mandiri/laporan.md": [
+1693,
+"6f4b94bd908b"
+],
+"db/elsa/ujian-mandiri/riwayat.json": [
+499712,
+"14ce2da19694"
+],
+"db/elsa/ujian-mandiri/denyut.json": [
+188,
+"b7396eb81ac5"
+],
+"db/elsa/ujian-mandiri/luka.json": [
+31593,
+"52545ebabec9"
+],
+"db/elsa/ujian-mandiri/daftar.json": [
+30478,
+"2fd00f868cef"
+],
+"db/elsa/nadi-gudang/nadi-state.json": [
+2210,
+"756ebb9ba800"
+],
+"db/elsa/nadi-gudang/denyut.json": [
+2962965,
+"b2b9cee38557"
+],
+"db/elsa/ujian/neuron.json": [
+58241,
+"6df8f8e3d7c9"
+],
+"db/elsa/ujian/amigdala100.json": [
+3717,
+"57fdfecfd857"
+],
+"db/elsa/ujian/soal_set.json": [
+8433,
+"0b2c0f63c0b1"
+],
+"db/elsa/ujian/sesi.json": [
+127318,
+"5a03aea34795"
+],
+"db/elsa/ujian/riwayat_ronde.json": [
+41393,
+"1ab1a22cfc1a"
+],
+"db/elsa/ujian/pelajaran.json": [
+244846,
+"3c89e4110358"
+],
+"db/elsa/ujian/amigdala.json": [
+44699,
+"cde586849521"
+],
+"db/elsa/ujian/hasil_terakhir.json": [
+84551,
+"fb13d9c2dabc"
+],
+"db/elsa/modal-jiwa/ganas.json": [
+921,
+"f676fe418ecf"
+],
+"db/elsa/modal-jiwa/neuron.json": [
+52147,
+"5a6dc54ec8bc"
+],
+"db/elsa/otonomi/otonomi.json": [
+76204,
+"bed3326c96e8"
+],
+"db/elsa/paham/neuron.json": [
+4571,
+"07b8de2b9f44"
+],
+"db/elsa/paham/aliran_vonis.json": [
+26259,
+"beb5c7a909c4"
+],
+"db/elsa/otak/makam.json": [
+87,
+"7d3a28c4afe4"
+],
+"db/elsa/dev-sh/dev.pid": [
+5,
+"3fd06ed1d7bf"
+],
+"db/elsa/dev-sh/log.jsonl": [
+965875,
+"af3c6479891b"
+],
+"db/elsa/dev-sh/crash-terakhir.txt": [
+2439,
+"8cd1d09b555d"
+],
+"db/elsa/kasus/kasus.json": [
+9705,
+"4739fd567603"
+],
+"db/elsa/ketua/vonis.json": [
+10619,
+"cc6cd8bd0b63"
+],
+"db/elsa/arah/naluri.json": [
+20530,
+"d85b2099834d"
+],
+"db/elsa/wasiat/kepatuhan.json": [
+265,
+"d1660c65b57d"
+],
+"db/elsa/wasiat/proses.json": [
+147,
+"b189f571b6fd"
+],
+"db/elsa/upgrade/neuron.json": [
+56167,
+"0425c19295a4"
+],
+"db/elsa/upgrade/duel.json": [
+10111,
+"fb075a2e81d5"
+],
+"db/elsa/upgrade/domino.json": [
+10413,
+"8a6cb0eb0089"
+],
+"db/elsa/guru/berita.json": [
+32,
+"53ab8eaba505"
+],
+"db/elsa/guru/pemahaman.json": [
+909,
+"23e741bc7de2"
+],
+"db/elsa/briefing/riwayat.json": [
+219672,
+"939e44ab1f84"
+],
+"db/elsa/briefing/terkini.json": [
+3646,
+"2da0b063854f"
+]
+}
+}

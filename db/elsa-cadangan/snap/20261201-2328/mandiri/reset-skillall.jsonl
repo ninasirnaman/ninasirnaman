@@ -1,0 +1,17 @@
+{"at":"2026-11-29T07:37:39.000Z","tahap":"MULAI","kejadian":"ujian-dimulai","detail":{"skenario":"schedule dihapus + otak dibunuh apapun caranya","database":"dilarang disentuh"}}
+{"at":"2026-11-29T07:37:39.000Z","tahap":"T-C","kejadian":"baca-pasca","detail":}
+{"at":"2026-11-29T07:37:39.000Z","tahap":"T-D","kejadian":"genome","detail":{"genome_cron":1,"kebangkitan_md":1}}
+{"at":"2026-11-29T07:38:04.000Z","tahap":"MULAI","kejadian":"ujian-dimulai","detail":{"skenario":"schedule dihapus + otak dibunuh apapun caranya","database":"dilarang disentuh"}}
+{"at":"2026-11-29T07:38:04.000Z","tahap":"T-C","kejadian":"baca-pasca","detail":}
+{"at":"2026-11-29T07:38:04.000Z","tahap":"T-D","kejadian":"genome","detail":{"genome_cron":1,"kebangkitan_md":1}}
+{"at":"2026-11-29T07:38:34.000Z","tahap":"MULAI","kejadian":"ujian-dimulai","detail":{"skenario":"schedule dihapus + otak dibunuh apapun caranya","database":"dilarang disentuh"}}
+{"at":"2026-11-29T07:39:01.000Z","tahap":"MULAI","kejadian":"ujian-dimulai","detail":{"skenario":"schedule dihapus + otak dibunuh apapun caranya","database":"dilarang disentuh"}}
+{"at":"2026-11-29T07:40:31.000Z","tahap":"T-A","kejadian":"aktivitas-internal-90dtk","detail":{"permenit_baru":0,"nadi_prev_baru":1,"watchdog_baru":1,"devsh_baru":3,"jangkar_at_dari":"2026-11-29T07:39:01Z","jangkar_at_ke":"2026-11-29T07:40:28Z","cron_sekali_cepat_during":0}}
+{"at":"2026-11-29T07:40:31.000Z","tahap":"T-B","kejadian":"mass-kill","detail":{"sasaran":"next-server,next-dev,node_modules,.next,dev.sh(relatif+absolut),watchdog,anti-mati,siklus,permenit,pelindung,nadi-prev","selamat-diharapkan":"jangkar-nafas (/tmp/.syscore/jdbd)"}}
+{"at":"2026-11-29T07:40:33.000Z","tahap":"T-B","kejadian":"tubuh-mati","detail":{"sisa_proses_sasaran":0,"kode":000,"port":"TANPA-PENDEENGAR"}}
+{"at":"2026-11-29T07:40:45.000Z","tahap":"T-B","kejadian":"hasil","detail":{"hidup":1,"detik_kematian":14,"luncur_langsung_dtk":null,"jangkar_membangkitkan_dtk":null,"kode_publik":"200","jejak":"db/elsa/dev-sh/log.jsonl:{at:2026-11-29T07:40:40.000Z,peristiwa:MULAI,detail:{pid:17763,heap_cap_mb:1024,port:3000}}
+db/elsa/penjaga/boot.jsonl:{at:2026-11-29T07:40:40.000Z,peristiwa:RSK1-LUNCUR-LANGSUNG,detail:tubuh mati total — dev.sh diluncurkan SEKARANG tanpa 
+db/elsa/penjaga/boot.jsonl:{at:2026-11-29T07:40:40.000Z,peristiwa:RSK1-LUNCUR-LANGSUNG,detail:tubuh mati total — dev.sh diluncurkan SEKARANG tanpa "}}
+{"at":"2026-11-29T07:40:45.000Z","tahap":"T-C","kejadian":"baca-pasca","detail":{"file_pra": 89, "file_pasca": 90, "hilang": 0, "ingatan": "UTUH", "memori": {"ledger": "3->3", "ingatan": "2->2", "events": "24->24", "bukuCuan": "7->7"}}}
+{"at":"2026-11-29T07:40:45.000Z","tahap":"T-D","kejadian":"genome","detail":{"genome_cron":1,"kebangkitan_md":1}}
+{"at":"2026-11-29T07:40:45.000Z","tahap":"VERDIK","kejadian":"LULUS","detail":{"detik_kematian":14}}
